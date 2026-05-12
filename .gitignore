@@ -1,0 +1,29 @@
+# Local user settings and runtime output
+settings.json
+perf_log.txt
+custom_presets.json
+
+# Local assistant / handoff / scratch context
+.claude/
+Codex_Context/
+AGENTS.md
+PROJECT_STATE.md
+POE2_UNMAPPED_REPORT.md
+_tmp_*
+
+# Build artifacts
+filter-profiles/build/
+filter-profiles/build_*/
+filter-profiles/dist/
+filter-profiles/dist_*/
+filter-profiles/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Downloaded/generated data caches
+card_cache/
+neversink/
+filter-profiles/card_cache/
+filter-profiles/neversink/
+FilterBuilder Reference/
+
